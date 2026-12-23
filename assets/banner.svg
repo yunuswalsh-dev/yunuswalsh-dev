@@ -27,11 +27,4 @@
 
   <!-- Subtitle -->
   <text x="82" y="168" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="0.4">MCP Tooling  ·  Telegram MTProto  ·  Automation  ·  Reverse Engineering</text>
-
-  <!-- Right pill: guns.lol -->
-  <g transform="translate(888, 106)">
-    <rect width="252" height="44" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
-    <circle cx="22" cy="22" r="4.5" fill="#38BDF8"/>
-    <text x="38" y="27" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600">guns.lol/yunuswalsh</text>
-  </g>
 </svg>
