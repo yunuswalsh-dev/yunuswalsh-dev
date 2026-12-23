@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090F"/>
+      <stop offset="55%" stop-color="#0A101D"/>
+      <stop offset="100%" stop-color="#0D192B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(960 65) rotate(145) scale(460 220)">
+      <stop offset="0%" stop-color="#229ED9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#229ED9" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1E293B" stroke-opacity="0.35" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#grid)"/>
+  <rect width="1200" height="260" rx="14" fill="url(#glow)"/>
+  <rect x="0.75" y="0.75" width="1198.5" height="258.5" rx="13.25" stroke="#1E293B" stroke-width="1.5"/>
+
+  <!-- Left accent bar -->
+  <rect x="56" y="72" width="4" height="116" rx="2" fill="#229ED9"/>
+
+  <!-- Main Title -->
+  <text x="80" y="128" fill="#F8FAFC" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, sans-serif" font-size="52" font-weight="700" letter-spacing="-1.2">Yunuswalsh</text>
+
+  <!-- Subtitle -->
+  <text x="82" y="168" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" letter-spacing="0.4">MCP Tooling  ·  Telegram MTProto  ·  Automation  ·  Reverse Engineering</text>
+
+  <!-- Right pill: guns.lol -->
+  <g transform="translate(888, 106)">
+    <rect width="252" height="44" rx="8" fill="#0F172A" stroke="#1E3A5F" stroke-width="1.2"/>
+    <circle cx="22" cy="22" r="4.5" fill="#38BDF8"/>
+    <text x="38" y="27" fill="#E2E8F0" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14.5" font-weight="600">guns.lol/yunuswalsh</text>
+  </g>
+</svg>
