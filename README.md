@@ -15,10 +15,10 @@
 
 ### Featured Lab Project
 
-**[telegram-pro-mcp](https://github.com/flavel6363-max/telegram-pro-mcp)** &nbsp;
-[![Stars](https://img.shields.io/github/stars/flavel6363-max/telegram-pro-mcp?style=flat-square&labelColor=08110B&color=2D7A47)](https://github.com/flavel6363-max/telegram-pro-mcp/stargazers)
-[![Release](https://img.shields.io/github/v/release/flavel6363-max/telegram-pro-mcp?style=flat-square&labelColor=08110B&color=143822)](https://github.com/flavel6363-max/telegram-pro-mcp/releases)
-[![License](https://img.shields.io/github/license/flavel6363-max/telegram-pro-mcp?style=flat-square&labelColor=08110B&color=143822)](https://github.com/flavel6363-max/telegram-pro-mcp/blob/main/LICENSE)
+**[telegram-pro-mcp](https://github.com/yunuswalsh-dev/telegram-pro-mcp)** &nbsp;
+[![Stars](https://img.shields.io/github/stars/yunuswalsh-dev/telegram-pro-mcp?style=flat-square&labelColor=08110B&color=2D7A47)](https://github.com/yunuswalsh-dev/telegram-pro-mcp/stargazers)
+[![Release](https://img.shields.io/github/v/release/yunuswalsh-dev/telegram-pro-mcp?style=flat-square&labelColor=08110B&color=143822)](https://github.com/yunuswalsh-dev/telegram-pro-mcp/releases)
+[![License](https://img.shields.io/github/license/yunuswalsh-dev/telegram-pro-mcp?style=flat-square&labelColor=08110B&color=143822)](https://github.com/yunuswalsh-dev/telegram-pro-mcp/blob/main/LICENSE)
 
 Full-spectrum Telegram MTProto MCP server built on Telethon:
 - **90+ native tools** — Stories, Channel Boosts & Appearance (Lv. 1–10), Custom Emoji Reactions, Join Requests, Stars, Native Voice Transcription, Real-Time Listeners & Multi-Account sessions.
@@ -33,3 +33,4 @@ Full-spectrum Telegram MTProto MCP server built on Telethon:
 | **MCP & AI Tooling** | Model Context Protocol, Python, TypeScript, CLI & Automation |
 | **Telegram / MTProto** | Telethon, raw TL schemas, channel & bot workflows |
 | **Reverse Engineering** | Ghidra, static analysis, binary inspection, scripting |
+
